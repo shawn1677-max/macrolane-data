@@ -1,5 +1,25 @@
 # MacroLane data changelog
 
+## 2026-12-01
+
+### Prices (2 changed)
+- Taco Bell, Crunchwrap Supreme: $5.99 -> $6.59 (https://www.menuxp.com/blog/taco-bell-crunchwrap-supreme-price; https://menupedia.us/taco-bell-menu/; https://www.tacobell.com/food/specialties)
+- Taco Bell, Nachos BellGrande: $6.49 -> $6.99 (https://www.tacobell.com/food/nachos; https://menupedia.us/taco-bell-menu/)
+
+### Deals (5 removed, 7 added)
+- Removed Dairy Queen: DQ Rewards (https://www.dairyqueen.com/en-us/BOGO-Blizzard/)
+- Removed KFC: $5 / $6 meal boxes (https://restaurantdive.com/news/kfc-value-feast-boxes-7-9-11-dollars/816145/)
+- Removed Taco Bell: Luxe Cravings Box ($7) (https://www.tacobell.com/food/deals-and-combos/supreme-luxe-box)
+- Removed Subway: Subway MVP Rewards (https://mix108.com/subway-rewards-change-2026/)
+- Removed Arby's: Meat & 3 Value Box (https://stories.inspirebrands.com/arbys-new-buffalo-ranch-chicken-sandwich/)
+- Added Burger King: Whopper Wednesday (https://www.chowhound.com/2170256/burger-king-whopper-wednesday-deal/)
+- Added Dairy Queen: DQ Rewards (https://www.dairyqueen.com/en-us/app/faq/)
+- Added KFC: $7 / $9 / $11 Box Feasts (https://finviz.com/news/340915/kfc-has-an-answer-to-the-value-wars-a-value-feast-fit-for-the-moment)
+- Added Taco Bell: Supreme Luxe Box ($7) (https://www.tacobell.com/food/deals-and-combos/supreme-luxe-box)
+- Added Taco Bell: Classic Luxe Box ($5) (https://www.tacobell.com/food/deals-and-combos/classic-luxe-box)
+- Added Subway: Subway Sub Club Rewards (https://mix108.com/subway-rewards-change-2026/)
+- Added Arby's: Meat & 3 Value Box (https://stories.inspirebrands.com/arbys-new-buffalo-ranch-chicken-sandwich/)
+
 ## 2026-11-01
 
 ### Prices (1 changed)

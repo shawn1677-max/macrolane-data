@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-01",
+  "version": "2026-12-01",
   "note": "Nutrition values are taken from each chain's published US nutrition facts (standard build, no modifications), except chains marked \"estimated\": those don't publish nutrition, so values are estimates from comparable published items and USDA data, with the basis recorded per item in \"basis\". Prices are approximate US national averages and vary by location. Item format: [id, name, category, calories, protein_g, carbs_g, fat_g, sat_fat_g, fiber_g, sugar_g, sodium_mg, price_usd].",
   "chains": [
     {
@@ -198,9 +198,9 @@
         ["cheesy_bean_rice", "Cheesy Bean and Rice Burrito", "burrito", 420, 10, 55, 17, 4, 6, 3, 880, 1.49],
         ["chicken_quesadilla", "Chicken Quesadilla", "wrap", 510, 27, 37, 27, 12, 3, 3, 1250, 6.29],
         ["cheese_quesadilla", "Cheese Quesadilla", "wrap", 470, 19, 37, 26, 13, 3, 3, 1110, 4.99],
-        ["crunchwrap", "Crunchwrap Supreme", "wrap", 530, 16, 71, 21, 6, 6, 6, 1200, 5.99],
+        ["crunchwrap", "Crunchwrap Supreme", "wrap", 530, 16, 71, 21, 6, 6, 6, 1200, 6.59],
         ["chalupa_supreme", "Chalupa Supreme (Beef)", "taco", 350, 13, 30, 20, 6, 3, 3, 560, 5.59],
-        ["nachos_bellgrande", "Nachos BellGrande", "side", 740, 16, 82, 38, 7, 12, 5, 1050, 6.49],
+        ["nachos_bellgrande", "Nachos BellGrande", "side", 740, 16, 82, 38, 7, 12, 5, 1050, 6.99],
         ["power_bowl_chicken", "Power Menu Bowl (Chicken)", "bowl", 470, 26, 50, 19, 6, 8, 3, 1200, 7.49],
         ["power_bowl_veggie", "Power Menu Bowl (Veggie)", "bowl", 430, 12, 56, 18, 5, 10, 3, 1000, 6.99],
         ["cantina_chicken_bowl", "Cantina Chicken Bowl", "bowl", 490, 25, 40, 25, 6, 8, 3, 1160, 8.49],
